@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Cyberdeck" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">#020614</item>
+        <item name="android:navigationBarColor">#020614</item>
+        <item name="android:windowBackground">#020614</item>
+    </style>
+</resources>
